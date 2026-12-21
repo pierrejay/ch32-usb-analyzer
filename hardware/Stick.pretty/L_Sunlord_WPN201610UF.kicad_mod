@@ -1,0 +1,133 @@
+(footprint "L_Sunlord_WPN201610UF"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Sunlord WPN201610UF, 2.0 x 1.6 x 1.0 mm, recommended land pattern table 3-1. 3D envelope from KiCad DFE201610P. https://datasheet.lcsc.com/datasheet/pdf/2b2bb4f135c8cf4b4c5598e66c1aad4a.pdf?productCode=C316331")
+	(tags "power inductor Sunlord WPN201610UF")
+	(property "Reference" "REF**"
+		(at 0 -1.75 0)
+		(layer "F.SilkS")
+		(uuid "ae15b897-7c1d-4e89-bc18-2d694027f702")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Sunlord_WPN201610UF"
+		(at 0 1.75 0)
+		(layer "F.Fab")
+		(uuid "19f0da95-2422-41db-84d6-3f03af9658c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41994ea4-b572-476c-bb8a-7857cae40d3c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9af82b5-91ce-4707-9ce4-6be5cb8e1cf1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.11 -1.115)
+		(end 1.11 -1.115)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a09e629a-b056-4b4b-9520-cae9c7a129ff")
+	)
+	(fp_line
+		(start 1.11 1.115)
+		(end -1.11 1.115)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c83f1f20-8fce-47c0-bcf6-fc7664b33c14")
+	)
+	(fp_rect
+		(start -1.35 -1.15)
+		(end 1.35 1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f85d79fb-00b2-4b49-9db0-2d8ea8539faf")
+	)
+	(fp_rect
+		(start -1 -0.8)
+		(end 1 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5a543490-b849-4db5-bb5a-233dfe998526")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d32ff1a0-3211-416c-9c0a-56c9cc3335bd")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.7 0)
+		(size 0.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "317f9e2a-2ca3-4ea5-8008-e56d740af71f")
+	)
+	(pad "2" smd roundrect
+		(at 0.7 0)
+		(size 0.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "96b1803b-b51f-424e-b59e-f2134ac087a7")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Murata_DFE201610P.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

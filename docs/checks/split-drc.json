@@ -1,0 +1,278 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T21:59:31",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.4",
+    "schematic_parity": [],
+    "source": "Splitter.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/USB-] on B.Cu, length 2.3008 mm",
+                    "pos": {
+                        "x": 107.66,
+                        "y": 83.96198
+                    },
+                    "uuid": "3783c7fe-9941-4d65-b0d9-c5096cc0fa36"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/CC_M2] on F.Cu, length 0.7300 mm",
+                    "pos": {
+                        "x": 113.046004,
+                        "y": 68.710577
+                    },
+                    "uuid": "b9b3f783-58f0-4665-abfc-cc08ae24871e"
+                },
+                {
+                    "description": "Via [/CC_M2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.079998,
+                        "y": 68.710577
+                    },
+                    "uuid": "ee29bab7-d65e-563f-b74e-de0b7f4fe73c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/CC_M2] on B.Cu, length 0.5855 mm",
+                    "pos": {
+                        "x": 113.46,
+                        "y": 69.124573
+                    },
+                    "uuid": "309aa343-9e74-4ce7-9cfc-f08c89490941"
+                },
+                {
+                    "description": "Via [/CC_M2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.079998,
+                        "y": 68.710577
+                    },
+                    "uuid": "ee29bab7-d65e-563f-b74e-de0b7f4fe73c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/USB+] on F.Cu, length 0.2700 mm",
+                    "pos": {
+                        "x": 111.906006,
+                        "y": 68.980576
+                    },
+                    "uuid": "47244170-c6c0-5506-81f0-15e25e38803d"
+                },
+                {
+                    "description": "Via [/USB+] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.939998,
+                        "y": 68.710577
+                    },
+                    "uuid": "d1bcd348-e7c6-586b-8d71-3f7e88b0b12d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/USB-] on F.Cu, length 0.2263 mm",
+                    "pos": {
+                        "x": 112.316005,
+                        "y": 69.070576
+                    },
+                    "uuid": "52ba4c88-f6f0-56e4-9661-58425c9f25aa"
+                },
+                {
+                    "description": "Via [/USB-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.51,
+                        "y": 68.710577
+                    },
+                    "uuid": "4595f855-cc8f-531d-af2b-18e3f56d3fb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/USB-] on F.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 112.476005,
+                        "y": 68.910576
+                    },
+                    "uuid": "f89a3362-d757-5ac5-a74d-551cc86a2cea"
+                },
+                {
+                    "description": "Via [/USB-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.51,
+                        "y": 68.710577
+                    },
+                    "uuid": "4595f855-cc8f-531d-af2b-18e3f56d3fb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/SBU2] on F.Cu, length 0.2602 mm",
+                    "pos": {
+                        "x": 111.52,
+                        "y": 68.45
+                    },
+                    "uuid": "1125363d-16ea-4d9a-a5db-3d2dd4b5a2bc"
+                },
+                {
+                    "description": "Via [/SBU2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.37,
+                        "y": 68.710576
+                    },
+                    "uuid": "b95ad0dc-3781-57fd-a299-934d359b4310"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/SBU2] on F.Cu, length 0.0766 mm",
+                    "pos": {
+                        "x": 111.336006,
+                        "y": 68.633994
+                    },
+                    "uuid": "285540fa-a6c1-4be2-af37-42ff2ac48e58"
+                },
+                {
+                    "description": "Via [/SBU2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.37,
+                        "y": 68.710576
+                    },
+                    "uuid": "b95ad0dc-3781-57fd-a299-934d359b4310"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/SBU2] on B.Cu, length 0.2700 mm",
+                    "pos": {
+                        "x": 111.336008,
+                        "y": 68.710576
+                    },
+                    "uuid": "4fd1904a-94a4-4f63-8539-179c90d8cd39"
+                },
+                {
+                    "description": "Via [/SBU2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.37,
+                        "y": 68.710576
+                    },
+                    "uuid": "b95ad0dc-3781-57fd-a299-934d359b4310"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/SBU2] on B.Cu, length 0.5798 mm",
+                    "pos": {
+                        "x": 107.511008,
+                        "y": 71.150576
+                    },
+                    "uuid": "f3160ea1-a3fd-4ad9-8535-b6f7587694da"
+                },
+                {
+                    "description": "Via [/SBU2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.091005,
+                        "y": 71.560576
+                    },
+                    "uuid": "2d952989-6ff0-5248-bff2-b6d4e2dd1764"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.627364,
+                        "y": 71.920576
+                    },
+                    "uuid": "0d64c1ed-ab81-5eff-ab6c-24a6c623180d"
+                },
+                {
+                    "description": "Segment of R4 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.627364,
+                        "y": 72.110576
+                    },
+                    "uuid": "21df2cf5-1d39-5311-be1c-ed16c91990e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

@@ -1,0 +1,216 @@
+(footprint "USB_C_16P_2MD_073"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SHOU HAN C2765186 / 16 contacts, 12 lands, 4 shield slots, 2 pegs")
+	(property "Reference" "REF**"
+		(at 0 -6.375 0)
+		(layer "F.SilkS")
+		(uuid "5bc32b37-0aef-4132-8f6e-3e72dbf8b363")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB_C_16P_2MD_073"
+		(at 0 6.375 0)
+		(layer "F.Fab")
+		(uuid "a8ab8825-ff0c-4d76-a099-a1313a65c82d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa5f42c4-d350-46a9-b900-b7ed293bbf3e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71403b06-b38e-46d0-9d3d-f72587ffc3a9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -5.15 -3.25)
+		(end 5.15 5.16)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6a15129b-1912-4d14-b59a-222a4980c982")
+	)
+	(fp_rect
+		(start -4.47 -2.48)
+		(end 4.47 4.88)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d67fd7f3-dbdb-4ab0-b12e-46c00f874d34")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b70fb572-4167-4deb-bc68-dd2f860ba006")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -2.89 -1.3)
+		(size 0.65 0.65)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e60ba59f-151e-4433-ae5a-279a4432a282")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.89 -1.3)
+		(size 0.65 0.65)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(uuid "07244358-0aa9-450c-98cd-e7ebf1bc8fd3")
+	)
+	(pad "A1B12" smd rect
+		(at -3.2 -2.38)
+		(size 0.55 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a7b09d07-f772-47d3-928f-4e80dde4f6cc")
+	)
+	(pad "A4B9" smd rect
+		(at -2.4 -2.38)
+		(size 0.55 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8f59bd1b-8439-4cf7-a74b-034d3317b6e7")
+	)
+	(pad "A5" smd rect
+		(at -1.25 -2.38)
+		(size 0.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "330d866c-896b-4b93-85b0-5eb08d61a362")
+	)
+	(pad "A6" smd rect
+		(at -0.25 -2.38)
+		(size 0.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f33e3288-dd62-4a51-a19f-2ae8aa64e3c6")
+	)
+	(pad "A7" smd rect
+		(at 0.25 -2.38)
+		(size 0.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6b4159ce-3996-42f4-af81-67cbfecec2b5")
+	)
+	(pad "A8" smd rect
+		(at 1.25 -2.38)
+		(size 0.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ea7058e9-6721-4aa5-b6bc-a7e9d6a36fd0")
+	)
+	(pad "B1A12" smd rect
+		(at 3.2 -2.38)
+		(size 0.55 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b5a99d5c-2f3b-41be-acbc-30715fcbcdb4")
+	)
+	(pad "B4A9" smd rect
+		(at 2.4 -2.38)
+		(size 0.55 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1430dccd-184e-4be9-a110-d6c2a0bd30a7")
+	)
+	(pad "B5" smd rect
+		(at 1.75 -2.38)
+		(size 0.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "06739c4b-5d25-44e6-92fb-bc45b4baae37")
+	)
+	(pad "B6" smd rect
+		(at 0.75 -2.38)
+		(size 0.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3498c385-53cd-4020-8b64-0a7694382c9c")
+	)
+	(pad "B7" smd rect
+		(at -0.75 -2.38)
+		(size 0.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2082f1de-9a6d-4dde-abeb-1ad64b12dfe7")
+	)
+	(pad "B8" smd rect
+		(at -1.75 -2.38)
+		(size 0.3 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9dc43dad-d8cf-4418-9d3f-d70b114de40b")
+	)
+	(pad "SH" thru_hole oval
+		(at -4.32 -1.8)
+		(size 1.1 2.2)
+		(drill oval 0.6 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "45586764-ad24-4e88-965d-e6f725264ad1")
+	)
+	(pad "SH" thru_hole oval
+		(at -4.32 2.38)
+		(size 1.1 1.9)
+		(drill oval 0.6 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "10c401c5-b994-4d97-a4e2-5334af292262")
+	)
+	(pad "SH" thru_hole oval
+		(at 4.32 -1.8)
+		(size 1.1 2.2)
+		(drill oval 0.6 1.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "68840eb6-18ee-47e1-a923-3de38d2c73fb")
+	)
+	(pad "SH" thru_hole oval
+		(at 4.32 2.38)
+		(size 1.1 1.9)
+		(drill oval 0.6 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fe5afa45-7334-4039-b10b-ce2cee856320")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Splitter.3dshapes/USB-C-C2765186.step"
+		(offset
+			(xyz 0 -1.2 1.68)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

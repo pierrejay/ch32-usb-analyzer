@@ -1,0 +1,33 @@
+(version 1)
+(rule "J1 Amphenol 12401610E4 - internal NPTH alignment slot"
+ (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
+ (constraint edge_clearance (min 0.28mm)))
+
+# JLC04161H-7628, F.Cu et B.Cu. Écart bord à bord sur les tronçons couplés.
+# La valeur optimale guide le routage simultané des deux pistes.
+(rule "USB HS - 0.205 / 0.135 mm"
+ (condition "A.hasNetclass('USB') && A.inDiffPair('*')")
+ (constraint track_width (opt 0.205mm))
+ (constraint diff_pair_gap (opt 0.135mm)))
+
+(rule "USB SS - 0.235 / 0.165 mm"
+ (condition "A.hasNetclass('SuperSpeed') && A.inDiffPair('*')")
+ (constraint track_width (opt 0.235mm))
+ (constraint diff_pair_gap (opt 0.165mm)))
+
+# En routage simple et en glissement, appliquer le minimum bord à bord
+# entre pistes de polarités opposées d'une même paire, y compris en courbe.
+# Les pastilles et les vias conservent leurs propres dégagements.
+(rule "USB HS - écart minimal entre brins"
+ (condition "A.hasNetclass('USB') && AB.isCoupledDiffPair() && (A.Type == 'Track' || A.Type == 'Arc') && (B.Type == 'Track' || B.Type == 'Arc')")
+ (constraint clearance (min 0.135mm)))
+
+(rule "USB SS - écart minimal entre brins"
+ (condition "A.hasNetclass('SuperSpeed') && AB.isCoupledDiffPair() && (A.Type == 'Track' || A.Type == 'Arc') && (B.Type == 'Track' || B.Type == 'Arc')")
+ (constraint clearance (min 0.165mm)))
+
+# Perçage et diamètre extérieur communs à tous les vias traversants.
+(rule "Vias traversants - 0.25 / 0.45 mm"
+ (condition "A.Type == 'Via' && A.Via_Type == 'Through'")
+ (constraint via_diameter (min 0.45mm) (opt 0.45mm) (max 0.45mm))
+ (constraint hole_size (min 0.25mm) (opt 0.25mm) (max 0.25mm)))
