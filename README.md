@@ -32,6 +32,8 @@ The CH32H417 senses host power through the SBU pins. Firmware can mirror the hos
 
 [Splitter project](splitter/hardware/Splitter.kicad_pro) - [Schematic](splitter/docs/schematic.pdf) - [STEP](splitter/Splitter.step)
 
+The [splitter case](splitter/docs/enclosure.png) uses one 2.5 × 8 mm countersunk screw for plastic, driven from below. [Base STL](splitter/mech/stl/base.stl) - [Lid STL](splitter/mech/stl/lid.stl) - [Case STEP](splitter/mech/enclosure.step)
+
 ## Hardware
 
 | Stick | Specification |
