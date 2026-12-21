@@ -87,3 +87,7 @@ Slide the PCB into either sleeve USB-A first. Both use the same [USB-C end cap](
 B1 has separate HOST and MON ports. **On B1, HOST powers the DUT.** Firmware is still in development.
 
 [Prepare B1 before first power-up](prototypes/) - [B1 schematic](prototypes/b1-schematic.pdf)
+
+## License
+
+Copyright © 2026 Pierre Jay. The original hardware designs, enclosures and accompanying documentation are licensed under [CERN-OHL-P-2.0](LICENSE) and provided without warranty. Third-party files retain their respective licenses.

@@ -1,0 +1,6 @@
+CH32H417 USB analyzer - hardware design history
+
+2026-12-21  Pierre Jay
+Initial repository release of the stick, HOST/MONITOR splitter, stick
+enclosure and B1 prototype documentation. Added the two-piece splitter
+enclosure and its printable parts.
